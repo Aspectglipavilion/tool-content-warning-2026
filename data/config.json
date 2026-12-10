@@ -1,0 +1,15 @@
+{
+  "build": "h693-6ecd30",
+  "stack": [
+    "bash",
+    "lua",
+    "go"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 489,
+  "rev": "ekxq-b885"
+}
