@@ -1,0 +1,8 @@
+# h693-6ecd30
+bin/
+Thumbs.db
+*.exe
+luac.out
+*.out
+vendor/
+# 2m6v-81e0
